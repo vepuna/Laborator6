@@ -1,0 +1,13 @@
+{
+  "name": "myapp_base",
+  "version": "1.0.0",
+  "description": "Laborator 6 - Aplicatie web cu MySQL",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "mysql2": "^3.6.5"
+  }
+}
