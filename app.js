@@ -59,7 +59,7 @@ app.get('/', async (req, res) => {
       <p class="status">Conectat la MySQL</p>
       <form method="POST" action="/messages">
         <input type="text" name="text" placeholder="Scrie un mesaj..." required>
-        <button type="submit">Add</button>
+        <button type="submit">Add 09.03.26</button>
       </form>
       <h2>Mesaje (${rows.length})</h2>`;
 
